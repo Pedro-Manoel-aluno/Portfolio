@@ -30,14 +30,15 @@
 
     <p>
       Durante a atividade, encontrei algumas dificuldades ao utilizar o terminal pelo celular, já que não tive uma boa oportunidade de investir em um notebook. Uma delas aconteceu quando tentei colar comandos utilizando o atalho Ctrl + V, mas o terminal não interpretava o comando corretamente.
-      Outra dificuldade foi durante a navegação entre as pastas. Inicialmente, escrevi o comando cd .. de maneira incorreta, separando os dois pontos, ocasionando em um erro notificado logo a linha abaixo.
+      Outra dificuldade foi durante a navegação entre as pastas. Inicialmente, escrevi o comando cd .. de maneira incorreta, separando os dois pontos, ocasionando em um erro notificado logo a linha abaixo.Também tive problemas ao configurar meu nome e e-mail no Git, além de dificuldades na autenticação com o GitHub. O primeiro token criado estava com permissão somente de leitura, o que impediu o envio das alterações ao repositório.
     </p>
 
     <h2>Resolução dos Problemas</h2>
 
     <p>
-      Para resolver o problema de colar comandos, utilizei a opção de colar disponível ao pressionar a tela do terminal.
-      Já na navegação entre as pastas, corrigi a escrita do comando cd .., colocando os dois pontos juntos. Assim, consegui retornar à pasta anterior e acessar novamente o diretório do repositório.
+      Para resolver o problema de colar comandos, utilizei a opção de colar disponível ao pressionar a tela do terminal.Já na navegação entre as pastas, corrigi a escrita do comando cd .., colocando os dois pontos juntos. Assim, consegui retornar à pasta anterior e acessar novamente o diretório do repositório.
+      Na configuração do Git, utilizei os comandos git config --global user.name e git config --global user.email, corrigindo também um erro em que havia colocado o e-mail no campo destinado ao nome.
+      Por fim, corrigi as permissões do token de acesso pessoal no GitHub, alterando a permissão de conteúdo para leitura e gravação. Assim, consegui autenticar minha conta e enviar as alterações.
     </p>
 
     <h2>Comandos Utilizados</h2>
@@ -62,6 +63,18 @@
       git status: verifica a situação do repositório e informa se existem alterações pendentes.
       <br><br>
       touch diario-git.html: cria o arquivo que será utilizado para registrar minha experiência.
+      <br><br>
+      git config --global user.name: configura o nome do autor dos commits.
+      <br><br>
+      git config --global user.email: configura o e-mail utilizado nos commits.
+      <br><br>
+      git config --global --list: permite verificar as configurações realizadas.
+      <br><br>
+      git add .: prepara os arquivos modificados e novos para serem registrados.
+      <br><br>
+      git commit -m: registra as alterações com uma mensagem.
+      <br><br>
+      git push: envia os commits para o repositório remoto no GitHub.
     </p>
 
     <h2>Processo de Atualização do Portfólio</h2>
@@ -69,14 +82,15 @@
     <p>
       O processo começou com a instalação do Git no ambiente de terminal do aplicativo Acode. Depois, utilizei o comando git clone para copiar meu repositório do GitHub para o ambiente local, utilizando HTTPS.
       Após a clonagem, acessei a pasta do projeto e utilizei o comando git status para verificar se o repositório estava sincronizado com o GitHub.
-      Em seguida, criei o arquivo diario-git.html, que será utilizado para registrar minha experiência com a ferramenta.
+      Em seguida, criei o arquivo diario-git.html, que será utilizado para registrar minha experiência com a ferramenta. Depois, utilizei git add . para preparar as alterações e git commit -m para registrá-las. Para finalizar, configurei um token de acesso pessoal com as permissões necessárias e utilizei git push para enviar os arquivos ao GitHub.
+      Inicialmente, enfrentei erros de autenticação e permissão, mas consegui resolvê-los e concluir o envio. O próprio terminal confirmou que a branch main foi atualizada no repositório remoto.
     </p>
 
     <h2>Conclusão</h2>
 
     <p>
-      Essa atividade está me proporcionando meu primeiro contato prático com o Git e o GitHub. Apesar das dificuldades iniciais, consegui realizar a instalação da ferramenta, clonar meu repositório e compreender alguns comandos básicos utilizados no processo.
-      Ainda estou aprendendo como funciona o controle de versões e como enviar as alterações para o repositório remoto, mas já consegui dar os primeiros passos na utilização dessas ferramentas.
+      Essa atividade está me proporcionando meu primeiro contato prático com o Git e o GitHub. Também aprendi a importância de configurar corretamente a identidade do Git e as permissões de acesso ao repositório.
+      Com isso, consegui compreender melhor como funciona o controle de versões e como as alterações realizadas localmente podem ser registradas e compartilhadas por meio de um repositório remoto.
     </p>
   
 
